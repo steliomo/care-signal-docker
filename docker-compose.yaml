@@ -12,3 +12,7 @@ services:
             source: /opt/care-signal/data
             target: /opt/care-signal/data
         restart: unless-stopped
+
+networks: 
+  refapp_network:
+    external: true
