@@ -1,0 +1,14 @@
+version: '3.5'
+
+services:
+    care-signal:
+        build:
+            context: .
+        image: care-signal
+        ports:
+            - "8000:8000"
+        volumes: 
+          - type: bind
+            source: /opt/care-signal/data
+            target: /opt/care-signal/data
+        restart: unless-stopped
