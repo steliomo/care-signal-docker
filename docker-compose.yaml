@@ -6,7 +6,7 @@ services:
         ports:
             - "8000:8000"
         networks:
-            - network
+            - refapp_network
         volumes: 
           - type: bind
             source: /opt/care-signal/data
