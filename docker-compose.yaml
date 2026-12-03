@@ -1,5 +1,3 @@
-version: '3.5'
-
 services:
     care-signal:
         build:
@@ -7,6 +5,8 @@ services:
         image: care-signal
         ports:
             - "8000:8000"
+        networks:
+            - network
         volumes: 
           - type: bind
             source: /opt/care-signal/data
