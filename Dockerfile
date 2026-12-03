@@ -20,6 +20,8 @@ RUN python -m pip install "fastapi[standard]"
 RUN python -m pip install pandas
 RUN python -m pip install python-multipart
 RUN python -m pip install xgboost
+RUN python -m pip install sqlalchemy
+
 
 # Expose the port that the application listens on.
 EXPOSE 8000
