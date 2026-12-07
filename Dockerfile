@@ -19,7 +19,7 @@ ENV PYTHONUNBUFFERED=1
 RUN python -m pip install "fastapi[standard]"
 RUN python -m pip install pandas
 RUN python -m pip install python-multipart
-RUN python -m pip install xgboost
+RUN python -m pip install xgboost-cpu
 RUN python -m pip install sqlalchemy
 RUN python -m pip install pymysql
 
