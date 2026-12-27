@@ -16,6 +16,7 @@ ENV PYTHONDONTWRITEBYTECODE=1
 # the application crashes without emitting any logs due to buffering.
 ENV PYTHONUNBUFFERED=1
 
+RUN python -m pip install --upgrade pip
 RUN python -m pip install "fastapi[standard]"
 RUN python -m pip install pandas
 RUN python -m pip install python-multipart
