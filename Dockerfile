@@ -23,7 +23,7 @@ RUN python -m pip install python-multipart
 RUN python -m pip install xgboost-cpu
 RUN python -m pip install sqlalchemy
 RUN python -m pip install pymysql
-RUN python -m pip install scikit-learn==1.10.0 joblib==1.6.0 imblearn==0.14.2
+RUN python -m pip install scikit-learn==1.10.0 joblib==1.6.0 imbalanced-learn==0.14.2
 
 # Expose the port that the application listens on.
 EXPOSE 8000
